@@ -163,6 +163,17 @@ export const PAISES = [
   { value: "CO", label: "Colombia" },
   { value: "PE", label: "Perú" },
   { value: "MX", label: "México" },
+  { value: "EC", label: "Ecuador" },
+  { value: "BO", label: "Bolivia" },
+  { value: "VE", label: "Venezuela" },
+  { value: "GT", label: "Guatemala" },
+  { value: "HN", label: "Honduras" },
+  { value: "SV", label: "El Salvador" },
+  { value: "NI", label: "Nicaragua" },
+  { value: "CR", label: "Costa Rica" },
+  { value: "PA", label: "Panamá" },
+  { value: "DO", label: "República Dominicana" },
+  { value: "PR", label: "Puerto Rico" },
   { value: "OT", label: "Otro" },
 ] as const
 

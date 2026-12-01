@@ -43,6 +43,17 @@ const PREFIJO: Partial<Record<PaisValue, string>> = {
   CO: "57",
   PE: "51",
   MX: "52",
+  EC: "593",
+  BO: "591",
+  VE: "58",
+  GT: "502",
+  HN: "504",
+  SV: "503",
+  NI: "505",
+  CR: "506",
+  PA: "507",
+  DO: "1",
+  PR: "1",
 }
 
 /**
