@@ -1191,7 +1191,7 @@ export const rotores: RotorPage[] = [
     eyebrow: "Para talleres de cardanes y rectificadoras de motores",
     h1: "Balanceadora de cardanes, cigüeñales e inducidos CIMAT",
     subtitle:
-      "Balanceadora de ejes y árboles de transmisión (equilibradora de cardanes), balanceadora de cigüeñales y balanceadora de inducidos (armaduras de motores eléctricos), con soporte desde Argentina.",
+      "Balanceadora de ejes y árboles de transmisión (balanceadora de cardán o flecha cardán, también llamada equilibradora de cardanes), balanceadora de cigüeñales y balanceadora de inducidos (armaduras de motores eléctricos), con soporte desde Argentina.",
     intro: [
       "Si su taller balancea cardanes de camión, semirremolque, tractores y cosechadoras o equipo pesado, cigüeñales de motores diésel o inducidos de motores eléctricos, la máquina se elige por el rotor y no por el número de modelo. CIMAT fabrica una línea específica para cada uno: la serie CMT-DS para árboles cardánicos de 1 a 4 tramos, la CMT-700 H2K para cigüeñales con estación de taladrado en máquina, y la línea horizontal universal para inducidos, armaduras y ejes con muñones.",
       "JEREN se ocupa de la ingeniería de aplicación, la importación, la puesta en marcha y la capacitación del personal sobre los rotores propios del taller. Indíquenos qué cardán, cigüeñal o inducido necesita balancear y le respondemos con la configuración que lo resuelve, con asesoramiento sin cargo.",
@@ -1519,16 +1519,16 @@ export const rotores: RotorPage[] = [
     slug: "mexico",
     rotor: "balanceadoras para México",
     eyebrow: "Para talleres y plantas de México",
-    h1: "Balanceadoras industriales CIMAT en México",
+    h1: "Balanceadora industrial CIMAT en México: máquina de balanceo dinámico",
     subtitle:
-      "Máquinas de balanceo dinámico para talleres de turbocargadores, rebobinado de motores, rectificadoras y autopartistas del Bajío, Monterrey y todo México, con ingeniería de aplicación, puesta en marcha y soporte de JEREN.",
+      "Máquina balanceadora para talleres de turbocargadores, rebobinado de motores, rectificadoras y autopartistas del Bajío, Monterrey y todo México: balanceadora dinámica de rotores, horizontal o vertical, o equipo de balanceo dinámico específico para su pieza, con ingeniería de aplicación, puesta en marcha y soporte de JEREN.",
     intro: [
-      "CIMAT fabrica balanceadoras en Bydgoszcz, Polonia, desde 1987 y se dedica solo al balanceo: horizontales para rotores con muñones, verticales para discos e impulsores, líneas específicas para turbocargadores, cigüeñales y flechas cardán, y celdas automáticas para producción en serie. La máquina se elige por el rotor —masa, geometría, velocidad de servicio y grado exigido—, no por un número de modelo.",
+      "CIMAT fabrica balanceadoras en Bydgoszcz, Polonia, desde 1987 y se dedica solo al balanceo: horizontales para rotores con muñones, verticales para discos e impulsores, líneas específicas para turbocargadores, cigüeñales y flechas cardán, y celdas automáticas para producción en serie. La máquina se elige por el rotor —masa, geometría, velocidad de servicio y grado exigido—, no por un número de modelo. Una balanceadora industrial mide el desbalance de un rotor mientras gira y le indica al operador cuánta masa agregar o quitar, y en qué ángulo, en cada plano de corrección.",
       "JEREN atiende México para CIMAT: define la configuración con usted, le envía la propuesta y se ocupa de la puesta en marcha y la capacitación en su planta. La máquina se exporta desde fábrica y usted la importa con su agente aduanal; el soporte de software y medición es remoto, por el router Wi-Fi integrado en la unidad de medición.",
     ],
     bullets: [
       "Talleres de turbocargadores: conjunto central (CHRA) hasta 300.000 rpm con la serie CMT-VSR y núcleo de hasta 16 kg con la CMT-TR.",
-      "Rebobinado de motores: horizontales compactas sin fundación para inducidos y armaduras desde 15 kg, o sobre bancada hasta 20.000 kg.",
+      "Rebobinado de motores: balanceadora de rotores eléctricos horizontal, compacta sin fundación para inducidos y armaduras desde 15 kg, o sobre bancada hasta 20.000 kg.",
       "Rectificadoras: cigüeñales de 7 a 700 kg con taladrado en la misma máquina (CMT-700 H2K); flechas cardán de hasta 4.600 mm (serie CMT-DS).",
       "¿Ya tiene una balanceadora? El retrofit con ROTORTEST moderniza la electrónica de medición sin cambiar la mecánica, también en máquinas de otras marcas.",
     ],
@@ -1599,9 +1599,9 @@ export const rotores: RotorPage[] = [
     interes: "nueva-balanceadora",
     linea: "mexico",
     seo: {
-      title: "Balanceadoras industriales CIMAT en México | Turbos, rebobinado y rectificado | JEREN",
+      title: "Balanceadora industrial CIMAT en México | Máquina de balanceo dinámico | JEREN",
       description:
-        "Balanceadoras CIMAT para talleres de turbocargadores, rebobinado de motores, rectificadoras y autopartistas en México. Ingeniería de aplicación, cotización en 48 horas, puesta en marcha y capacitación en planta.",
+        "Balanceadora industrial y dinámica CIMAT para talleres de turbocargadores, rebobinado de motores, rectificadoras y autopartistas en México. Ingeniería de aplicación, cotización en 48 horas, puesta en marcha y capacitación en planta.",
     },
   },
   {
@@ -1621,7 +1621,7 @@ export const rotores: RotorPage[] = [
     subtitle:
       "Máquinas de balanceo dinámico para empresas de servicio de balanceo, talleres de turbos y rebobinado, y plantas de minería, pesca, cemento y agroindustria en Lima, Callao, Arequipa, Trujillo y todo el Perú, con ingeniería de aplicación, puesta en marcha y soporte de JEREN.",
     intro: [
-      "CIMAT fabrica balanceadoras en Bydgoszcz, Polonia, desde 1987 y se dedica solo al balanceo: horizontales para rotores con muñones, verticales para discos e impulsores, líneas específicas para turbocargadores, cigüeñales y ejes cardán, la portátil SmaRT para balancear en sitio y celdas automáticas para producción en serie. La máquina se elige por el rotor —masa, geometría, velocidad de servicio y grado exigido—, no por un número de modelo.",
+      "CIMAT fabrica balanceadoras en Bydgoszcz, Polonia, desde 1987 y se dedica solo al balanceo: horizontales para rotores con muñones, verticales para discos e impulsores, líneas específicas para turbocargadores, cigüeñales y ejes cardán, la portátil SmaRT para balancear en sitio y celdas automáticas para producción en serie. La máquina se elige por el rotor —masa, geometría, velocidad de servicio y grado exigido—, no por un número de modelo. Cada balanceadora industrial CIMAT de taller es una máquina de balanceo dinámico: una balanceadora dinámica de rotores que mide el desbalance mientras la pieza gira e indica cuánta masa agregar o quitar, y en qué ángulo.",
       "En el Perú buena parte del balanceo industrial lo hacen empresas de servicio que van a la planta con equipo portátil o reciben rotores en su taller. Una balanceadora propia les permite hacer en taller, con certificado de grado, lo que hoy se terceriza o se resuelve en campo: rotores de ventiladores de mina y de secado, bombas de pulpa, poleas, zarandas, motores rebobinados, turbos. JEREN define la configuración con usted, le envía la propuesta y se ocupa de la puesta en marcha y la capacitación en su taller o planta; el soporte de software y medición es remoto, por el router Wi-Fi integrado en la unidad de medición.",
     ],
     bullets: [

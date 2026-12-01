@@ -138,7 +138,10 @@ export function RotorPage({ r }: { r: RotorPageContent }) {
         <section id="top" className="scroll-mt-24 border-b border-[var(--c-line)] bg-[var(--c-surface)]">
           <div className={container}>
             <div className="grid gap-10 py-10 sm:py-14 lg:grid-cols-[minmax(0,1fr)_minmax(0,520px)] lg:items-center lg:gap-16 lg:py-20">
-              <div>
+              {/* En mobile los botones van pegados al H1 (`order`): con el párrafo y las
+                  viñetas antes quedaban debajo de la primera pantalla (medido el 01/12
+                  en 390×740: entre 725 y 982 px). Desde `sm` el orden no cambia. */}
+              <div className="flex flex-col">
                 <Breadcrumbs items={crumbsRotor(r)} />
                 <div className="mt-8">
                   <Eyebrow>{r.eyebrow}</Eyebrow>
@@ -146,11 +149,11 @@ export function RotorPage({ r }: { r: RotorPageContent }) {
                 <h1 className="mt-4 text-pretty text-[1.75rem] font-bold leading-[1.1] tracking-tight sm:text-[2.4rem] lg:text-[2.75rem]">
                   {r.h1}
                 </h1>
-                <p className="mt-6 max-w-[58ch] text-base leading-[1.6] text-[var(--c-ink-2)] sm:text-[1.0625rem]">
+                <p className="order-2 mt-6 max-w-[58ch] text-base leading-[1.6] text-[var(--c-ink-2)] sm:order-none sm:text-[1.0625rem]">
                   {r.subtitle}
                 </p>
 
-                <ul className="mt-6 space-y-2.5">
+                <ul className="order-3 mt-6 space-y-2.5 sm:order-none">
                   {r.bullets.map((bullet) => (
                     <li
                       key={bullet}
@@ -162,7 +165,7 @@ export function RotorPage({ r }: { r: RotorPageContent }) {
                   ))}
                 </ul>
 
-                <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
+                <div className="order-1 mt-6 flex flex-col gap-3 sm:order-none sm:mt-8 sm:flex-row sm:items-center">
                   <Cta
                     location="rotor-hero"
                     interes={r.interes}
