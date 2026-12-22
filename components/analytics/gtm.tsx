@@ -35,7 +35,8 @@ export function GoogleTagManager() {
           página empuje antes quedan en el dataLayer y GTM los procesa al
           llegar; la conversión (`form_submit`) ocurre mucho después.
           Espera a que termine gtag.js de GA4 (`ga4:cargado`, ver `ga4.tsx`)
-          para no bajar una segunda copia; a los 5 s carga igual.
+          para no bajar una segunda copia; a los 12 s carga igual (gtag.js
+          espera la primera interacción o 8 s desde el 22/12/2026).
           En localhost no carga: una prueba local no dispara conversiones de Ads. */}
       <Script id="gtm-loader" strategy="lazyOnload">
         {`(function(){if(/^(localhost|127\.0\.0\.1)$/.test(location.hostname))return;function cargar(){if(window.__gtmCargado)return;window.__gtmCargado=true;
@@ -44,7 +45,7 @@ new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
 j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
 })(window,document,'script','dataLayer','${id}');}
-if(window.__ga4Pendiente&&!window.__ga4Cargado){window.addEventListener('ga4:cargado',cargar,{once:true});setTimeout(cargar,5000);}else{cargar();}})();`}
+if(window.__ga4Pendiente&&!window.__ga4Cargado){window.addEventListener('ga4:cargado',cargar,{once:true});setTimeout(cargar,12000);}else{cargar();}})();`}
       </Script>
     </>
   )

@@ -1522,6 +1522,92 @@ export const rotores: RotorPage[] = [
     },
   },
   {
+    // Destino de los grupos "Balanceo en sitio" (22/12/2026): tenían el mejor
+    // CTR de la cuenta y caían en /cimat, que casi no nombra la portátil.
+    // No hay fila en `specRows` ni foto propia de la SmaRT: la página no
+    // publica capacidades; solo lo que ya decía `balanceoCampo` y las FAQ.
+    slug: "balanceadora-portatil",
+    rotor: "balanceo en sitio",
+    eyebrow: "Para balancear en sitio, sin desmontar el rotor",
+    h1: "Balanceadora portátil CIMAT",
+    subtitle:
+      "También llamada balanceador dinámico portátil o equipo de balanceo dinámico portátil: la SmaRT mide y corrige el desbalance en sitio (in situ), con el rotor montado en su propia máquina.",
+    intro: [
+      "Hay rotores que no conviene o no se pueden llevar al taller: el ventilador de mina, el rotor en boca de pozo, el secadero. Desmontarlos y trasladarlos significa días de parada. La balanceadora portátil SmaRT de CIMAT es el equipo de balanceo en campo para esos casos: mide y corrige el desbalance con el rotor montado en su propia máquina, en horas de parada en lugar de días.",
+      "Además de balancear, la SmaRT evalúa la severidad de vibración según DIN ISO 10816-3 y documenta los resultados, de modo que el trabajo queda respaldado ante el cliente o ante mantenimiento. JEREN define con usted la configuración a partir de los rotores que balancea, gestiona la importación y capacita a su personal, con asesoramiento sin cargo desde la primera consulta.",
+    ],
+    bullets: [
+      "Mide y corrige el desbalance con el rotor montado, sin desmontarlo ni trasladarlo.",
+      "Evalúa la severidad de vibración según DIN ISO 10816-3 y documenta los resultados.",
+      "Importación, capacitación y soporte de JEREN desde Argentina para toda la región.",
+    ],
+    specLines: [],
+    lineasTexto: "",
+    imagenes: [
+      {
+        src: "/images/cimat/aplicacion-ventilador-industrial.webp",
+        alt: "Rodete de ventilador industrial montado sobre el plato de una balanceadora vertical CIMAT",
+        width: 1400,
+        height: 403,
+        caption:
+          "El ventilador industrial es el caso típico de balanceo en sitio. En la foto, el mismo rodete sobre una balanceadora vertical de taller.",
+      },
+    ],
+    gradosCodigos: [],
+    gradoNota: "",
+    explicacion: {
+      titulo: "Cómo se balancea en sitio con la portátil",
+      intro: "El rotor no sale de su máquina: el equipo va hasta donde está.",
+      pasos: [
+        {
+          titulo: "Medición con el rotor montado",
+          texto:
+            "La SmaRT mide el desbalance con el rotor en su propia máquina, sin desmontarlo ni llevarlo al taller.",
+        },
+        {
+          titulo: "Corrección en el lugar",
+          texto:
+            "El desbalance se corrige ahí mismo, en horas de parada en lugar de los días que lleva desmontar y trasladar.",
+        },
+        {
+          titulo: "Evaluación de la vibración",
+          texto:
+            "El equipo evalúa la severidad de vibración según DIN ISO 10816-3, la norma con la que mantenimiento juzga el estado de la máquina.",
+        },
+        {
+          titulo: "Resultados documentados",
+          texto:
+            "Los resultados quedan documentados, para entregar al cliente o archivar en el historial del equipo.",
+        },
+      ],
+    },
+    faqs: [
+      {
+        question: "¿Se puede balancear sin desmontar el rotor?",
+        answer:
+          "Sí. La balanceadora portátil SmaRT mide y corrige el desbalance con el rotor montado en su propia máquina y evalúa la severidad de vibración según DIN ISO 10816-3, con documentación de resultados. Es la opción para ventiladores de mina, rotores en boca de pozo o secaderos, donde el equipo no se puede mover.",
+      },
+      {
+        question: "¿Cuándo conviene una portátil y cuándo una balanceadora de taller?",
+        answer:
+          "La portátil resuelve el rotor que no se puede mover. La balanceadora de taller permite recibir rotores de distintas plantas y entregar un certificado de grado según ISO 21940-11. Muchas empresas de servicio trabajan con las dos: la portátil para el balanceo en sitio que ya hacen y una horizontal universal para lo que hoy tercerizan. Lo definimos con usted según los rotores que balancea.",
+      },
+      {
+        question: "¿JEREN presta el servicio de balanceo en sitio?",
+        answer:
+          "No. JEREN vende la balanceadora portátil y capacita a su personal para que el balanceo lo haga su propio equipo. No balancea rotores de terceros.",
+      },
+    ],
+    faqTitulo: "Lo que se pregunta sobre la balanceadora portátil",
+    interes: "balanceo-de-campo",
+    linea: "portatil",
+    seo: {
+      title: "Balanceadora portátil CIMAT SmaRT | Balanceo en sitio | JEREN",
+      description:
+        "Balanceadora portátil CIMAT SmaRT: equipo de balanceo dinámico portátil que mide y corrige el desbalance en sitio, con el rotor montado. Evaluación de vibración según DIN ISO 10816-3. Importación, capacitación y soporte de JEREN.",
+    },
+  },
+  {
     // Página de país, no de rotor: reusa la plantilla porque el recorrido es el
     // mismo (argumento, líneas, grado, cómo se trabaja, formulario). JEREN
     // atiende México por decisión de Ariel del 15/10; el alcance territorial por

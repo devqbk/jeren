@@ -20,6 +20,20 @@ export function HeroSection() {
               {hero.h1}
             </h1>
 
+            {/* Solo en mobile, pegados al H1 (22/12/2026): debajo del párrafo y las
+                viñetas quedaban fuera de la primera pantalla (y≈693 en 412×823).
+                En desktop el formulario ya está al lado. */}
+            <div className="mt-6 grid grid-cols-[minmax(0,1fr)_auto] gap-3 lg:hidden">
+              <Cta location="hero-mobile" className="w-full" />
+              <TelefonoLink
+                location="hero-mobile"
+                className="inline-flex min-h-11 items-center justify-center gap-1.5 rounded-md border border-[var(--c-line)] bg-white px-4 text-sm font-semibold text-[var(--c-ink)]"
+              >
+                <Phone className="size-4" aria-hidden="true" />
+                Llamar
+              </TelefonoLink>
+            </div>
+
             <div className="mt-6 grid gap-8 sm:grid-cols-[minmax(0,1fr)_200px] sm:items-start lg:grid-cols-[minmax(0,1fr)_220px]">
               <div>
                 <p className="max-w-[58ch] text-base leading-[1.6] text-[var(--c-ink-2)] sm:text-[1.0625rem]">
@@ -34,17 +48,6 @@ export function HeroSection() {
                   ))}
                 </ul>
 
-                {/* Solo en mobile: en desktop el formulario ya está al lado. */}
-                <div className="mt-6 grid grid-cols-[minmax(0,1fr)_auto] gap-3 lg:hidden">
-                  <Cta location="hero-mobile" className="w-full" />
-                  <TelefonoLink
-                    location="hero-mobile"
-                    className="inline-flex min-h-11 items-center justify-center gap-1.5 rounded-md border border-[var(--c-line)] bg-white px-4 text-sm font-semibold text-[var(--c-ink)]"
-                  >
-                    <Phone className="size-4" aria-hidden="true" />
-                    Llamar
-                  </TelefonoLink>
-                </div>
               </div>
 
               <figure className="mx-auto w-full max-w-[220px] sm:mx-0">

@@ -71,10 +71,14 @@ export const videos = {
 // ── 1. Hero ──────────────────────────────────────────────────────────────────
 
 export const hero = {
-  eyebrow: "CribMaster® · Stanley Black & Decker · Petróleo & Gas · Minería",
-  h1: "Insumos, EPP y herramientas bajo control, en la mina y en el yacimiento.",
+  // H1 con el producto (22/12/2026): el anterior ("Insumos, EPP y herramientas
+  // bajo control, en la mina y en el yacimiento.") no nombraba ninguno y acotaba
+  // a minería y petróleo una campaña que apunta a toda la Argentina. Las
+  // keywords de pañol y herramientas tenían Quality Score 1.
+  eyebrow: "CribMaster® · Stanley Black & Decker · Vending industrial",
+  h1: "Expendedoras de EPP y herramientas CribMaster: cada retiro, registrado.",
   subtitle:
-    "CribMaster entrega cada ítem a un operario identificado con tarjeta o PIN, registra la transacción en el momento y repone solo lo que se consume. Expendedoras industriales, lockers y gabinetes inteligentes, con un software que se integra al ERP y concentra los datos de todos los sitios.",
+    "Máquinas expendedoras de EPP y de herramientas, lockers industriales y gabinetes inteligentes para la gestión de pañol. CribMaster entrega cada ítem a un operario identificado con tarjeta o PIN, registra la transacción en el momento y repone solo lo que se consume: control de EPP e inventario de herramientas en la mina, el yacimiento y la planta, con un software que se integra al ERP.",
   bullets: [
     "Cada retiro autorizado con tarjeta o PIN y registrado por persona, área y turno.",
     "Reposición solo de lo que se consume, con el stock en tiempo real.",

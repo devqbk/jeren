@@ -46,6 +46,13 @@ export function GoogleAnalytics() {
           `window.gtag` existe desde la hidratación y lo que se dispare antes
           queda en el dataLayer hasta que gtag.js lo procese.
 
+          Desde el 22/12/2026 gtag.js no baja al terminar el `load` sino con la
+          primera interacción (toque, tecla o scroll) o a los 8 s, lo que ocurra
+          antes: entre este script, gtm.js y el gtag de Ads eran 497 KB (57% del
+          peso de la página) y de 0,6 a 1,3 s de hilo principal justo cuando el
+          visitante empieza a leer. Costo aceptado por Ariel: la visita que se
+          va antes de los 8 s sin tocar nada no llega a GA4.
+
           En localhost GA4 queda apagado (`ga-disable-<id>`, el opt-out oficial
           de gtag): las pruebas locales del 28/09 metieron 25 sesiones y 8
           `form_error` falsos en la propiedad (11% del periodo). */}
@@ -58,10 +65,12 @@ gtag('js', new Date());
 gtag('config', '${GA4_ID}');`}
       </Script>
       <Script id="ga4-loader" strategy="lazyOnload">
-        {`(function(){var s=document.createElement('script');s.async=true;
+        {`(function(){var hecho=false;function cargar(){if(hecho)return;hecho=true;var s=document.createElement('script');s.async=true;
 s.src='https://www.googletagmanager.com/gtag/js?id=${GA4_ID}';
 function listo(){window.__ga4Cargado=true;window.dispatchEvent(new Event('ga4:cargado'));}
-s.onload=listo;s.onerror=listo;document.head.appendChild(s);})();`}
+s.onload=listo;s.onerror=listo;document.head.appendChild(s);}
+['pointerdown','touchstart','keydown','scroll'].forEach(function(e){window.addEventListener(e,cargar,{once:true,passive:true});});
+setTimeout(cargar,8000);})();`}
       </Script>
     </>
   )
