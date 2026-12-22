@@ -21,8 +21,8 @@ export async function registrarContactoWhatsapp(datos: {
   const empresa = (datos.empresa ?? "").trim().slice(0, 160)
   const ref = (datos.ref ?? "").trim()
   if (datos.website) return
-  if (datos.campana !== "cimat" && datos.campana !== "cribmaster") return
-  if (!nombre || !empresa || !/^(CI|CM)-[A-Z0-9]{4}$/.test(ref)) return
+  if (datos.campana !== "cimat" && datos.campana !== "cribmaster" && datos.campana !== "polytex") return
+  if (!nombre || !empresa || !/^(CI|CM|PX)-[A-Z0-9]{4}$/.test(ref)) return
 
   const atribucion = (Array.isArray(datos.atribucion) ? datos.atribucion : [])
     .slice(0, 20)

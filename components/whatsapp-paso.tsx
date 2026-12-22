@@ -6,7 +6,7 @@ import { track } from "@/components/cimat/track"
 
 /**
  * Paso previo a WhatsApp en las landings: pide nombre y empresa, crea el
- * contacto en el CRM con un código (CI-XXXX / CM-XXXX) y abre WhatsApp con ese
+ * contacto en el CRM con un código (CI-XXXX / CM-XXXX / PX-XXXX) y abre WhatsApp con ese
  * código en el mensaje. Así el chat que le llega a Fabián se cruza con el lead
  * (y con el anuncio que lo trajo) sin tener la API de WhatsApp.
  *
@@ -17,7 +17,7 @@ import { track } from "@/components/cimat/track"
  * Usa <dialog> nativo para no sumar JS de Radix a la landing.
  */
 
-type Campana = "cimat" | "cribmaster"
+type Campana = "cimat" | "cribmaster" | "polytex"
 
 const CLAVE_ATRIB = "jeren_atribucion"
 const PARAMS = ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term", "gclid", "gbraid", "wbraid", "gad_campaignid", "gad_source"]
@@ -50,11 +50,20 @@ function leerAtribucion(): [string, string][] {
   return pares
 }
 
+const PREFIJO_REF: Record<Campana, string> = { cimat: "CI", cribmaster: "CM", polytex: "PX" }
+/** Prefijo de los eventos de cada landing: los de /cimat no llevan. */
+const PREFIJO_EVENTO: Record<Campana, string> = { cimat: "", cribmaster: "cm_", polytex: "px_" }
+const TOKENS: Record<Campana, Record<string, string>> = {
+  cimat: { "data-cimat": "" },
+  cribmaster: { "data-cribmaster": "" },
+  polytex: { "data-polytex": "" },
+}
+
 function nuevoRef(campana: Campana): string {
   const letras = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789"
   const azar = crypto.getRandomValues(new Uint8Array(4))
   const cuerpo = Array.from(azar, (b) => letras[b % letras.length]).join("")
-  return `${campana === "cimat" ? "CI" : "CM"}-${cuerpo}`
+  return `${PREFIJO_REF[campana]}-${cuerpo}`
 }
 
 /** Reescribe el mensaje del link con nombre, empresa y código. */
@@ -72,8 +81,8 @@ export function WhatsappPaso({ campana }: { campana: Campana }) {
   const destino = useRef("")
   const ubicacion = useRef("")
   const [errores, setErrores] = useState<{ nombre?: string; empresa?: string }>({})
-  const voz = campana === "cimat" ? "usted" : "vos"
-  const evento = campana === "cimat" ? "whatsapp_paso" : "cm_whatsapp_paso"
+  const voz = campana === "cribmaster" ? "vos" : "usted"
+  const evento = `${PREFIJO_EVENTO[campana]}whatsapp_paso`
 
   useEffect(() => {
     guardarAtribucion()
@@ -123,7 +132,7 @@ export function WhatsappPaso({ campana }: { campana: Campana }) {
     }).catch(() => {})
     track(`${evento}_enviado`, { page: window.location.pathname })
     // La conversión: llegó a WhatsApp con nombre y empresa.
-    track(campana === "cimat" ? "whatsapp_click" : "cm_whatsapp_click",
+    track(`${PREFIJO_EVENTO[campana]}whatsapp_click`,
       { cta_location: ubicacion.current, page: window.location.pathname })
     dialogo.current?.close()
     // Sin "noopener" en las features: con eso window.open devuelve null siempre
@@ -137,7 +146,7 @@ export function WhatsappPaso({ campana }: { campana: Campana }) {
     "mt-1 block min-h-11 w-full rounded-md border border-[var(--c-line)] bg-white px-3 text-base text-[var(--c-ink)] focus:border-[var(--c-ink)] focus:outline-none"
 
   // El wrapper hereda los tokens de color de la landing (--c-ink, --c-line).
-  const tokens = campana === "cimat" ? { "data-cimat": "" } : { "data-cribmaster": "" }
+  const tokens = TOKENS[campana]
 
   return (
     <div {...tokens} className="contents">

@@ -10,7 +10,7 @@
  * y el mail sale igual.
  */
 
-export type Campana = "cimat" | "cribmaster"
+export type Campana = "cimat" | "cribmaster" | "polytex"
 
 export type ContactoCrm = {
   campana: Campana
