@@ -13,7 +13,9 @@
 //     vigencia y el alcance del acuerdo con Polytex están sin confirmar
 //     (pendiente de Ariel, 22/12/2026). Se dice lo que JEREN hace: comercializa,
 //     instala y da soporte.
-//   · No se nombra a ningún cliente de JEREN.
+//   · Único cliente que se nombra: Tenaris Siderca (OK de Ariel, 29/12/2026). Se dice solo lo que
+//     está en los mails de dic 2019 – ene 2020: compró a JEREN un dispensador Polytex D300 para su
+//     planta de Campana. No se afirma que esté instalado ni en operación (no hay constancia).
 //   · Trato de usted, como /cimat: la campaña es para toda Latinoamérica.
 // ─────────────────────────────────────────────────────────────────────────────
 
@@ -81,7 +83,7 @@ export const hero = {
 export const trustBar = [
   { fuente: "JEREN", value: "40+ años", label: "comercializando, instalando y dando soporte a equipamiento industrial" },
   { fuente: "Polytex", value: "6.000+", label: "instalaciones en todo el mundo, según el fabricante" },
-  { fuente: "Latinoamérica", value: "En español", label: "relevamiento, propuesta, puesta en marcha y soporte" },
+  { fuente: "En Argentina", value: "Tenaris Siderca", label: "compró a JEREN un dispensador Polytex D300 para su planta de Campana" },
 ]
 
 // ── 2. Cómo funciona (cifras del fabricante) ─────────────────────────────────
@@ -193,6 +195,10 @@ export const jeren = {
     "JEREN SRL comercializa, instala y da soporte a equipamiento industrial desde hace más de 40 años, con oficinas en la Ciudad de Buenos Aires y atención en español para toda Latinoamérica.",
     "Relevamos la operación, proponemos la configuración de dispensadores, retornos y etiquetas, y acompañamos la puesta en marcha y la integración con sus sistemas.",
   ],
+  antecedente: {
+    eyebrow: "Antecedente en Argentina",
+    texto: "Tenaris Siderca compró a JEREN un dispensador automático de uniformes Polytex D300 para su planta de Campana, Buenos Aires.",
+  },
 }
 
 // ── 7. Formulario y cierre ───────────────────────────────────────────────────

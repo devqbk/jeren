@@ -215,6 +215,10 @@ export function AplicaSection() {
               <p key={p.slice(0, 30)}>{p}</p>
             ))}
           </div>
+          <div className="mt-8 border-l-4 border-[var(--c-accent-2)] pl-5">
+            <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-white/60">{jeren.antecedente.eyebrow}</p>
+            <p className="mt-2 text-[15px] font-semibold leading-[1.6] text-white">{jeren.antecedente.texto}</p>
+          </div>
         </div>
       </div>
     </Section>
