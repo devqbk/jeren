@@ -13,10 +13,10 @@ export function HeroSection() {
   return (
     <section id="top" className="relative scroll-mt-24 overflow-hidden bg-[var(--c-surface)]">
       <div className={container}>
-        <div className="grid gap-10 py-10 sm:py-14 lg:grid-cols-[minmax(0,1fr)_minmax(0,450px)] lg:items-start lg:gap-16 lg:py-20">
+        <div className="grid gap-10 py-10 sm:py-14 lg:grid-cols-[minmax(0,1fr)_minmax(0,450px)] lg:items-start lg:gap-16 lg:py-12">
           <div>
             <Eyebrow>{hero.eyebrow}</Eyebrow>
-            <h1 className="mt-4 text-pretty text-[1.75rem] font-bold leading-[1.1] tracking-tight sm:text-[2.4rem] lg:text-[2.9rem]">
+            <h1 className="mt-4 text-pretty text-[1.75rem] font-bold leading-[1.1] tracking-tight sm:text-[2.4rem] lg:text-[2.6rem]">
               {hero.h1}
             </h1>
 
@@ -63,12 +63,12 @@ export function HeroSection() {
           </div>
 
           <div id="solicitar" className="flex scroll-mt-24 flex-col">
-            <div className="flex flex-1 flex-col rounded-xl border border-[var(--c-line)] bg-white p-6 shadow-[0_1px_2px_rgba(0,0,0,0.04)] sm:p-8">
+            <div className="flex flex-1 flex-col rounded-xl border border-[var(--c-line)] bg-white p-6 shadow-[0_1px_2px_rgba(0,0,0,0.04)] sm:p-7">
               <p className="text-[13px] font-semibold uppercase tracking-[0.14em] text-[var(--c-muted)]">
                 Demostración o propuesta
               </p>
-              <p className="mt-3 text-sm leading-relaxed text-[var(--c-ink-2)]">{hero.microcopy}</p>
-              <div className="mt-6">
+              <p className="mt-2 text-sm leading-relaxed text-[var(--c-ink-2)]">{hero.microcopy}</p>
+              <div className="mt-5">
                 <LeadForm ctaLocation="hero-form" />
               </div>
             </div>

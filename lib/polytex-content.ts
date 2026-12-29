@@ -70,7 +70,7 @@ export const hero = {
     "Relevamiento, instalación y soporte de JEREN, en español, para Latinoamérica.",
   ],
   microcopy:
-    "Cuéntenos cuántas personas usan uniforme y cómo se entrega hoy. Le proponemos la configuración y coordinamos una demostración, sin cargo.",
+    "Cuéntenos cómo entrega hoy los uniformes. Le proponemos la configuración y una demostración, sin cargo.",
   image: {
     src: "/images/brands/polytex/d300-pro.png",
     alt: "Dispensador automático de uniformes Polytex D300 PRO, con pantalla táctil y lector de tarjetas",
@@ -215,6 +215,7 @@ export { PAISES, type PaisValue } from "@/lib/cimat-content"
 export const formulario = {
   ayudaOperacion:
     "Por ejemplo: cuántas personas usan uniforme, cuántas prendas por persona, cuántos sitios, y si la lavandería es propia o tercerizada.",
+  placeholderOperacion: "Opcional: cuántas personas usan uniforme, cuántos sitios, lavandería propia o tercerizada.",
   privacidad: "Usamos sus datos solo para responder esta consulta.",
   respuesta: "Le respondemos el día hábil siguiente por email o WhatsApp.",
   confirmacion:

@@ -223,7 +223,7 @@ export function LeadForm({ ctaLocation = "hero-form", className }: { ctaLocation
       onFocus={onFocus}
       onBlur={validarCampo}
       noValidate
-      className={cn("space-y-4 sm:space-y-5", className)}
+      className={cn("space-y-4", className)}
     >
       <AttributionFields origen={ctaLocation} />
 
@@ -234,7 +234,7 @@ export function LeadForm({ ctaLocation = "hero-form", className }: { ctaLocation
 
       <div className="grid gap-4 sm:grid-cols-2">
         <Campo uid={`${uid}-email`} name="email" type="email" label="Email" required error={err.email} disabled={isPending} autoComplete="email" />
-        <Campo uid={`${uid}-telefono`} name="telefono" type="tel" label="Teléfono o WhatsApp" hint="opcional" disabled={isPending} autoComplete="tel" />
+        <Campo uid={`${uid}-telefono`} name="telefono" type="tel" label="Teléfono o WhatsApp" placeholder="Opcional" disabled={isPending} autoComplete="tel" />
       </div>
 
       <div className="grid gap-4 sm:grid-cols-2">
@@ -268,22 +268,23 @@ export function LeadForm({ ctaLocation = "hero-form", className }: { ctaLocation
             </p>
           ) : null}
         </div>
-        <Campo uid={`${uid}-cargo`} name="cargo" label="Cargo o área" hint="opcional" disabled={isPending} autoComplete="organization-title" />
+        <Campo uid={`${uid}-cargo`} name="cargo" label="Cargo o área" placeholder="Opcional" disabled={isPending} autoComplete="organization-title" />
       </div>
 
       <div>
         <label htmlFor={`${uid}-operacion`} className={labelCls}>
-          Su operación <span className="font-normal text-[var(--c-muted)]">— opcional</span>
+          Su operación
         </label>
         <textarea
           id={`${uid}-operacion`}
           name="operacion"
-          rows={3}
+          rows={2}
           disabled={isPending}
+          placeholder={formulario.placeholderOperacion}
           aria-describedby={`${uid}-operacion-hint`}
-          className={cn(field, "mt-2 min-h-[76px] resize-y")}
+          className={cn(field, "mt-2 min-h-[68px] resize-y leading-snug")}
         />
-        <p id={`${uid}-operacion-hint`} className="mt-2 text-[13px] leading-relaxed text-[var(--c-muted)]">
+        <p id={`${uid}-operacion-hint`} className="sr-only">
           {formulario.ayudaOperacion}
         </p>
       </div>
@@ -376,7 +377,7 @@ function Campo({
   label,
   type = "text",
   required,
-  hint,
+  placeholder,
   error,
   disabled,
   autoComplete,
@@ -386,7 +387,7 @@ function Campo({
   label: string
   type?: string
   required?: boolean
-  hint?: string
+  placeholder?: string
   error?: string
   disabled?: boolean
   autoComplete?: string
@@ -394,14 +395,15 @@ function Campo({
   return (
     <div>
       <label htmlFor={uid} className={labelCls}>
-        {label}{" "}
-        {required ? <span className="text-[#b80000]">*</span> : hint ? <span className="font-normal text-[var(--c-muted)]">— {hint}</span> : null}
+        {label}
+        {required ? <span className="text-[#b80000]"> *</span> : null}
       </label>
       <input
         id={uid}
         name={name}
         type={type}
         disabled={disabled}
+        placeholder={placeholder}
         autoComplete={autoComplete}
         aria-invalid={Boolean(error)}
         aria-describedby={error ? `${uid}-err` : undefined}
