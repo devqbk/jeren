@@ -345,8 +345,15 @@ export function LeadForm({ ctaLocation = "hero-form", className }: { ctaLocation
         {isPending ? "Enviando la consulta." : ""}
       </p>
 
+      <p className="mt-2 text-[13px] leading-relaxed text-[var(--c-muted)]">
+        <span className="font-semibold text-[var(--c-ink-2)]">{formulario.respuesta}</span> {formulario.privacidad}{" "}
+        <Link href="/privacidad" className="underline underline-offset-4 hover:text-[var(--c-ink)]">
+          Cómo tratamos sus datos
+        </Link>
+        .
+      </p>
       {siteKey ? (
-        <div className="mt-3 min-h-[70px]">
+        <div className={turnstileListo ? "min-h-[70px]" : undefined}>
           {turnstileListo ? (
             <Turnstile
               key={turnstileVersion}
@@ -360,13 +367,6 @@ export function LeadForm({ ctaLocation = "hero-form", className }: { ctaLocation
         </div>
       ) : null}
 
-      <p className="mt-2 text-[13px] leading-relaxed text-[var(--c-muted)]">
-        <span className="font-semibold text-[var(--c-ink-2)]">{formulario.respuesta}</span> {formulario.privacidad}{" "}
-        <Link href="/privacidad" className="underline underline-offset-4 hover:text-[var(--c-ink)]">
-          Cómo tratamos sus datos
-        </Link>
-        .
-      </p>
     </form>
   )
 }
