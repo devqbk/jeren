@@ -22,6 +22,7 @@ const RUTAS: { path: string; priority: number; changeFrequency: MetadataRoute.Si
     changeFrequency: "monthly" as const,
   })),
   { path: "/cribmaster", priority: 0.9, changeFrequency: "monthly" },
+  { path: "/polytex", priority: 0.9, changeFrequency: "monthly" },
   { path: "/privacidad", priority: 0.3, changeFrequency: "yearly" },
 ]
 

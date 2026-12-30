@@ -27,9 +27,8 @@ export const metadata: Metadata = {
     description: seo.description,
     images: [{ url: hero.image.src, width: hero.image.width, height: hero.image.height, alt: hero.image.alt }],
   },
-  // Noindex hasta que Ariel confirme la vigencia y el alcance del acuerdo con Polytex (22/12/2026).
-  // Los anuncios funcionan igual; al confirmar: index true y sumar /polytex a app/sitemap.ts.
-  robots: { index: false, follow: false },
+  // Indexable desde el 30/12/2026 (OK de Ariel); está en app/sitemap.ts.
+  robots: { index: true, follow: true },
 }
 
 const jsonLd = {
