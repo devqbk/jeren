@@ -51,6 +51,14 @@ export const marcasNuevas = [
     industrias: ["petroleo-gas", "mineria"],
     landing: "/cribmaster",
   },
+  {
+    slug: "polytex",
+    name: "Polytex",
+    description: "Dispensadores automáticos de uniformes y ropa de trabajo, unidades de retorno y trazabilidad RFID de cada prenda: entrega 24/7 con control por persona.",
+    website: "https://polytex-technologies.com/es/",
+    industrias: ["petroleo-gas", "mineria"],
+    landing: "/polytex",
+  },
 ]
 
 // Marcas de Electrónica
@@ -249,6 +257,13 @@ export const petroleoGasBrands = [
     website: "https://www.cribmaster.com",
     landing: "/cribmaster",
   },
+  {
+    slug: "polytex",
+    name: "Polytex",
+    description: "Entrega automática de ropa de trabajo y uniformes en el yacimiento, con trazabilidad RFID",
+    website: "https://polytex-technologies.com/es/",
+    landing: "/polytex",
+  },
 ]
 
 export const mineriaBrands = [
@@ -267,6 +282,13 @@ export const mineriaBrands = [
     description: "Gestión automatizada de insumos, EPP y herramientas en la mina",
     website: "https://www.cribmaster.com",
     landing: "/cribmaster",
+  },
+  {
+    slug: "polytex",
+    name: "Polytex",
+    description: "Entrega automática de ropa de trabajo y uniformes en la mina, con trazabilidad RFID",
+    website: "https://polytex-technologies.com/es/",
+    landing: "/polytex",
   },
 ]
 
